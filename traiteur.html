@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Traiteur — L’éphémère</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="container inner">
+    <div class="brand"><img src="assets/logo.png" alt="L’éphémère"><span>L’éphémère</span></div>
+    <nav><a href="index.html">Accueil</a><a href="emporter.html">Cuisine à emporter</a><a class="active" href="traiteur.html">Traiteur</a><a href="le-chef.html">Le chef</a><a href="location.html">Location</a><a href="contact.html">Contact</a></nav>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </div></header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner reveal">
+        <div>
+          <p class="kicker">Service traiteur</p>
+          <h1>Un devis simple & rapide</h1>
+          <p class="lead">Dites-nous l’essentiel. On revient vers vous avec une proposition personnalisée.</p>
+        </div>
+        <figure class="media" style="border-radius:22px;overflow:hidden;box-shadow:0 28px 60px rgba(0,0,0,.16)">
+          <img src="assets/agneau.jpg" alt="Plat traiteur">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form reveal">
+        <form onsubmit="event.preventDefault(); const b=encodeURIComponent(
+          'Nom: '+this.nom.value+'\nEmail: '+this.email.value+'\nTél: '+(this.tel.value||'-')+'\n\nÉvénement: '+this.evt.value+'\nDate: '+this.date.value+'\nConvives: '+(this.convives.value||'-')+'\n\nMessage:\n'+(this.msg.value||'-')
+        ); location.href='mailto:lephemere.lagny@gmail.com?subject=Demande%20de%20devis%20Traiteur&body='+b;">
+          <div class="row">
+            <label>Votre nom <input name="nom" required></label>
+            <label>Email <input name="email" type="email" required></label>
+          </div>
+          <div class="row">
+            <label>Téléphone (optionnel) <input name="tel" type="tel"></label>
+            <label>Type d’événement
+              <select name="evt">
+                <option>Mariage</option><option>Anniversaire</option><option>Séminaire</option><option>Privé</option><option>Autre</option>
+              </select>
+            </label>
+          </div>
+          <div class="row">
+            <label>Date <input name="date" type="date"></label>
+            <label>Nombre de convives <input name="convives" type="number" min="1"></label>
+          </div>
+          <label>Message (vos envies, contraintes…) <textarea name="msg" rows="4" placeholder="Ex : cocktail dînatoire street-food, options végétariennes…"></textarea></label>
+          <div class="actions" style="justify-content:flex-start"><button class="btn primary">Envoyer la demande</button></div>
+          <p class="note">* Envoi via votre logiciel e-mail (mailto). Aucune donnée n’est stockée.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container">© <span id="yt"></span> L’éphémère</div></footer>
+  <script>document.getElementById('yt').textContent=new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le chef — L’éphémère</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="container inner">
+    <div class="brand"><img src="assets/logo.png" alt="L’éphémère"><span>L’éphémère</span></div>
+    <nav><a href="index.html">Accueil</a><a href="emporter.html">Cuisine à emporter</a><a href="traiteur.html">Traiteur</a><a class="active" href="le-chef.html">Le chef</a><a href="location.html">Location</a><a href="contact.html">Contact</a></nav>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </div></header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner reveal">
+        <div>
+          <p class="kicker">Le chef</p>
+          <h1>Maxime, chef & créateur de goût</h1>
+          <p class="lead">Je suis Maxime, cuisinier un brin déjanté 😅. 25 ans derrière les fourneaux pour semer du bonheur dans vos assiettes 👨‍🍳. Street-food, traiteur, italien, français… je fais voyager vos papilles — avec du fait-maison et beaucoup de bonne humeur. 🔥</p>
+          <div class="actions">
+            <a class="btn primary" href="traiteur.html">Demander un devis</a>
+            <a class="btn ghost" target="_blank" rel="noopener" href="https://instagram.com/lephemere_dk">@lephemere_dk</a>
+          </div>
+          <div class="socials" aria-label="Réseaux sociaux">
+            <a href="https://instagram.com/lephemere_dk" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor"/><circle cx="12" cy="12" r="4.5" stroke="currentColor"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+            </a>
+            <a href="https://facebook.com/lephemere_dk" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 10h3V7h-3c-1.7 0-3 1.3-3 3v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@lephemere_dk" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a5 5 0 0 0 4 4V9.5a8 8 0 0 1-4-1.1V15a6 6 0 1 1-6-6c.3 0 .7 0 1 .1V12a3 3 0 1 0 3 3V3h2Z"/></svg>
+            </a>
+          </div>
+        </div>
+        <figure class="media"><img src="assets/portrait.jpg" alt="Maxime derrière son comptoir"></figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+        <figure class="media" style="box-shadow:0 28px 60px rgba(0,0,0,.16)"><img src="assets/portrait2.jpg" alt="Maxime tenant des gâteaux"></figure>
+        <article class="card">
+          <h2 style="margin-top:0">Mon parcours</h2>
+          <p>Je suis <strong>Maxime</strong>, 40 ans, 25 ans de cuisine au compteur. J’ai commencé à 15 ans et je n’ai jamais quitté les fourneaux : traiteur, restaurants à thèmes, cabaret (en cuisine 😉), italien, brasserie, traditionnel français. Pourquoi se limiter quand on peut faire voyager les papilles ?</p>
+          <p>J’ai grimpé les échelons avec passion — des montagnes de casseroles, des kilos de patates, et une curiosité intacte. Aujourd’hui, avec <strong>L’éphémère</strong>, je propose une street-food généreuse et un <strong>traiteur sur-mesure</strong> : produits de saison, fait-maison, exécution nette, service chaleureux.</p>
+          <p>Mon but : des plats qui donnent envie de danser, et des événements dont on se souvient.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container">© <span id="ylc"></span> L’éphémère</div></footer>
+  <script>document.getElementById('ylc').textContent=new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

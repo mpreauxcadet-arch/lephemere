@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L’éphémère — Accueil</title>
+  <meta name="description" content="Cuisine à emporter et livraison, traiteur pour tous événements, location de vaisselle & matériel.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <div class="brand"><img src="assets/logo.png" alt="L’éphémère"><span>L’éphémère</span></div>
+      <nav aria-label="Navigation principale">
+        <a class="active" href="index.html">Accueil</a>
+        <a href="emporter.html">Cuisine à emporter</a>
+        <a href="traiteur.html">Traiteur</a>
+        <a href="le-chef.html">Le chef</a>
+        <a href="location.html">Location</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner reveal">
+        <div>
+          <p class="kicker">Street-food & Traiteur</p>
+          <h1>L’éphémère</h1>
+          <p class="lead">Cuisine à emporter et service traiteur pour vos événements</p>
+          <div class="actions">
+            <a class="btn primary" href="https://choppe-ta-gamelle.com/" target="_blank" rel="noopener">Commander à emporter</a>
+            <a class="btn ghost" href="traiteur.html">Demander un devis</a>
+          </div>
+          <!-- Réseaux -->
+          <div class="socials" aria-label="Réseaux sociaux">
+            <a href="https://instagram.com/lephemere_dk" target="_blank" rel="noopener" aria-label="Instagram">
+              <!-- Instagram SVG -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor"/><circle cx="12" cy="12" r="4.5" stroke="currentColor"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61552014537830" target="_blank" rel="noopener" aria-label="Facebook">
+              <!-- Facebook SVG -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13 10h3V7h-3c-1.7 0-3 1.3-3 3v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@l_ephemere_dk" target="_blank" rel="noopener" aria-label="TikTok">
+              <!-- TikTok SVG (simplifié) -->
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3a5 5 0 0 0 4 4V9.5a8 8 0 0 1-4-1.1V15a6 6 0 1 1-6-6c.3 0 .7 0 1 .1V12a3 3 0 1 0 3 3V3h2Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Carousel hero -->
+        <div class="carousel" data-carousel>
+          <div class="track">
+            <div class="slide"><img src="assets/burger.jpg" alt="Burger croustillant"></div>
+            <div class="slide"><img src="assets/arancini.jpg" alt="Arancini dorés"></div>
+            <div class="slide"><img src="assets/agneau.jpg" alt="Plat mijoté"></div>
+            <div class="slide"><img src="assets/dessert.jpg" alt="Dessert framboise"></div>
+            <div class="slide"><img src="assets/piping.jpg" alt="Dressage en cuisine"></div>
+          </div>
+          <button class="nav prev" aria-label="Précédent">‹</button>
+          <button class="nav next" aria-label="Suivant">›</button>
+          <div class="dots" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 cartes avec icônes -->
+    <section class="section">
+      <div class="container cards reveal">
+        <article class="card">
+          <div class="icon">
+            <!-- Sac à emporter -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M7 9V7a5 5 0 0 1 10 0v2" stroke="#ff8a3d" stroke-width="2"/><path d="M5 9h14l-1 11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 9Z" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Cuisine à emporter</h3>
+          <p>Plats prêts à emporter ou livrés chez vous.</p>
+          <a class="btn ghost" href="emporter.html">En savoir plus</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">
+            <!-- Cloche traiteur -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 6a6 6 0 0 0-6 6h12a6 6 0 0 0-6-6Z" stroke="#ff8a3d" stroke-width="2"/><path d="M4 14h16M10 6a2 2 0 1 1 4 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Traiteur</h3>
+          <p>Menus personnalisés pour vos événements.</p>
+          <a class="btn primary" href="traiteur.html">Demander un devis</a>
+        </article>
+
+        <article class="card">
+          <div class="icon">
+            <!-- Vaisselle / location -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="12" r="4.5" stroke="#ff8a3d" stroke-width="2"/><path d="M14 8h6M14 12h6M14 16h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Location matériel & vaisselle</h3>
+          <p>Assiettes, verres, couverts, nappage & mobilier.</p>
+          <a class="btn ghost" href="location.html">Voir les options</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center">
+        <div>© <span id="year"></span> L’éphémère</div>
+        <div style="display:flex;gap:16px;flex-wrap:wrap">
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="cgv.html">CGV</a>
+          <a href="politique-confidentialite.html">Politique de confidentialité</a>
+          <a href="https://instagram.com/lephemere_dk" target="_blank" rel="noopener">@lephemere_dk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

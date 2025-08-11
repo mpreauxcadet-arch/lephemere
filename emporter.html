@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuisine à emporter — L’éphémère</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="container inner">
+    <div class="brand"><img src="assets/logo.png" alt="L’éphémère"><span>L’éphémère</span></div>
+    <nav><a href="index.html">Accueil</a><a class="active" href="emporter.html">Cuisine à emporter</a><a href="traiteur.html">Traiteur</a><a href="le-chef.html">Le chef</a><a href="location.html">Location</a><a href="contact.html">Contact</a></nav>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </div></header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner reveal">
+        <div>
+          <p class="kicker">Cuisine à emporter</p>
+          <h1>Commandez en ligne</h1>
+          <p class="lead">Retrait sur place ou livraison rapide. Produits frais, recettes généreuses.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://choppe-ta-gamelle.com/" target="_blank" rel="noopener">Commander à emporter</a>
+            <a class="btn ghost" href="https://www.ubereats.com/fr/store/lephemere/QT3x9GoVU1ib1Whjprk9EA?diningMode=DELIVERY&pl=JTdCJTIyYWRkcmVzcyUyMiUzQSUyMkxhZ255LXN1ci1NYXJuZSUyMiUyQyUyMnJlZmVyZW5jZSUyMiUzQSUyMkNoSUpnVHNlLWhRYjVrY1JJRmVNYU1PQ0N3USUyMiUyQyUyMnJlZmVyZW5jZVR5cGUlMjIlM0ElMjJnb29nbGVfcGxhY2VzJTIyJTJDJTIybGF0aXR1ZGUlMjIlM0E0OC44NzI5NiUyQyUyMmxvbmdpdHVkZSUyMiUzQTIuNzEzMDE2JTdE&ps=1&sc=SEARCH_SUGGESTION" target="_blank" rel="noopener">Commander sur Uber Eats</a>
+          </div>
+        </div>
+        <figure class="carousel" data-carousel>
+          <div class="track">
+            <div class="slide"><img src="assets/arancini.jpg" alt="Arancini"></div>
+            <div class="slide"><img src="assets/burger.jpg" alt="Burger"></div>
+            <div class="slide"><img src="assets/dessert.jpg" alt="Dessert"></div>
+          </div>
+          <button class="nav prev" aria-label="Précédent">‹</button>
+          <button class="nav next" aria-label="Suivant">›</button>
+          <div class="dots" aria-hidden="true"></div>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container">© <span id="y"></span> L’éphémère</div></footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

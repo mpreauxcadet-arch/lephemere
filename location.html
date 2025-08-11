@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Location — L’éphémère</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="container inner">
+    <div class="brand"><img src="assets/logo.png" alt="L’éphémère"><span>L’éphémère</span></div>
+    <nav><a href="index.html">Accueil</a><a href="emporter.html">Cuisine à emporter</a><a href="traiteur.html">Traiteur</a><a href="le-chef.html">Le chef</a><a class="active" href="location.html">Location</a><a href="contact.html">Contact</a></nav>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </div></header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner reveal">
+        <div>
+          <p class="kicker">Location</p>
+          <h1>Matériel & vaisselle</h1>
+          <p class="lead">Parcourez les catégories. Écrivez-nous pour vérifier disponibilité & tarif.</p>
+        </div>
+        <figure class="media"><img src="assets/piping.jpg" alt="En cuisine"></figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cards reveal">
+        <article class="card"><h3>Assiettes blanches</h3><p>Ø 26 cm – lot sur demande.</p></article>
+        <article class="card"><h3>Verres à eau</h3><p>Lot sur demande.</p></article>
+        <article class="card"><h3>Couverts inox</h3><p>Fourchettes, couteaux, cuillères.</p></article>
+        <article class="card"><h3>Nappes blanches</h3><p>Différentes dimensions.</p></article>
+        <article class="card"><h3>Chaises pliantes</h3><p>Robustes, faciles à transporter.</p></article>
+        <article class="card"><h3>Tables rectangulaires</h3><p>Idéales buffet/banquet.</p></article>
+      </div>
+      <div class="container" style="margin-top:14px">
+        <a class="btn primary" href="contact.html">Demander la disponibilité</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container">© <span id="yl"></span> L’éphémère</div></footer>
+  <script>document.getElementById('yl').textContent=new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>
